@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "ReceiverApp.UI\\ReceiverApp.UI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "SenderApp.UI\\SenderApp.UI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

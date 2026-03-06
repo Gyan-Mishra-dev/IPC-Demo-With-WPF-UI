@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ReceiverApp.UI/ReceiverApp.UI.csproj" />
+  <Project Path="SenderApp.UI/SenderApp.UI.csproj" />
+</Solution>
